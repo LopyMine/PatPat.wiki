@@ -4,11 +4,11 @@ And finally, let's try to add our own sound for custom animation. Actually, ther
 
 1) First, we will need to get our sound. For example, I downloaded the piston activation sound from Internet, but it's `.mp3` which is wrong us.
 
-<img src="https://github.com/LopyMine/Profile/blob/main/img/wiki/adding_sound_2.png?raw=true" width="600px" alt="showcase"/>
+<img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/adding_animation_sound/adding_sound_2.png?raw=true" width="600px" alt="showcase"/>
 
 2) **Because we will need to convert our sound from `.mp3` to `.ogg`. For it, you can use any online converter. You cannot just rename file!** 
 
-<img src="https://github.com/LopyMine/Profile/blob/main/img/wiki/adding_sound_1.png?raw=true" width="600px" alt="showcase"/>
+<img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/adding_animation_sound/adding_sound_1.png?raw=true" width="600px" alt="showcase"/>
 
 3) Good, now we have the right sound. All that remains is to register this sound.
 
@@ -17,7 +17,7 @@ And finally, let's try to add our own sound for custom animation. Actually, ther
 1) First, we need to put this sound to `assets/namespace/sounds/` folder (for us `namespace` will be `patpat` folder).
    Second, we need to create file at `assets/namespace/sounds.json` and register our sound in it. You can read this [wiki](https://minecraft.fandom.com/wiki/Sounds.json) to know more about this file.
 
-<img src="https://github.com/LopyMine/Profile/blob/main/img/wiki/adding_sound_0.png?raw=true" width="600px" alt="showcase"/>
+<img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/adding_animation_sound/adding_sound_0.png?raw=true" width="600px" alt="showcase"/>
 
 Here is a simple example of this file content:
 
@@ -110,7 +110,7 @@ Here is what we want to add:
 4) So, let's test our ready-to-use resource pack!
 
 <p><a href="https://youtu.be/rNBidvtxwKg">
-<img src="https://github.com/LopyMine/Profile/blob/main/img/wiki/video_preview_2.png?raw=true" width="450px" alt="showcase" title="*Open Video on YouTube*"/>
+<img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/video_preview_2.png?raw=true" width="450px" alt="Youtube Video (click here to open it)" title="*Open Video on YouTube*"/>
 </a></p>
 
 ---
@@ -118,12 +118,12 @@ Here is what we want to add:
 <p>
 
 <a href="https://github.com/LopyMine/Profile/wiki/Creating-Animation-Config">
-<img style="vertical-align: left" src="https://github.com/user-attachments/assets/54f3e415-214a-4a47-960d-f3b7ac4b5001" width="345px" alt="showcase"/>
+<img style="vertical-align: left" src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/adding_animation_sound/goto/adding_animation_sound(s)_previous.png?raw=true" width="345px" alt="Previous"/>
 </a>
-<img style="vertical-align: left" src="https://github.com/user-attachments/assets/56794abc-206a-4127-9f97-8850473170cf" width="10px" alt="showcase"/>
+<img style="vertical-align: left" src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/space.png?raw=true" width="10px"/>
 
 <a href="https://github.com/LopyMine/Profile/wiki/Ready%E2%80%90To%E2%80%90Use-Resource-Pack">
-<img style="vertical-align: left" src="https://github.com/user-attachments/assets/63b6b482-0936-48e6-9142-d0df19cf42ce" width="345px" alt="showcase"/>
+<img style="vertical-align: left" src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/adding_animation_sound/goto/adding_animation_sound(s)_next.png?raw=true" width="345px" alt="Next"/>
 </a>
 
 </p>
