@@ -12,12 +12,12 @@ To get started, I recommend downloading this template resource pack [here](#temp
 <p>
 
 <a href="https://github.com/LopyMine/Profile/wiki/Home">
-<img style="vertical-align: left" src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/getting_started/goto/getting_started_previous.png?raw=true" width="345px" alt="showcase"/>
+<img style="vertical-align: left" src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/getting_started/goto/getting_started_previous.png?raw=true" width="345px" alt="Previous"/>
 </a>
-<img style="vertical-align: left" src="https://github.com/user-attachments/assets/56794abc-206a-4127-9f97-8850473170cf" width="10px" alt="showcase"/>
+<img style="vertical-align: left" src="https://github.com/user-attachments/assets/56794abc-206a-4127-9f97-8850473170cf" width="10px"/>
 
 <a href="https://github.com/LopyMine/Profile/wiki/Creating-Animation-Texture">
-<img style="vertical-align: left" src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/getting_started/goto/getting_started_next.png?raw=true" width="345px" alt="showcase"/>
+<img style="vertical-align: left" src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/getting_started/goto/getting_started_next.png?raw=true" width="345px" alt="Next"/>
 </a>
 
 </p>
