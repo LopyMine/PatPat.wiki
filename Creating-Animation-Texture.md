@@ -29,7 +29,7 @@ Let's try to create texture which will store animated 2D piston.
 <a href="https://github.com/LopyMine/Profile/wiki/Getting-Started-%E2%80%A2-About-Custom-Animations">
 <img style="vertical-align: left" src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/creating_animation_texture/goto/creating_animation_texture_previous.png?raw=true" width="345px" alt="Previous"/>
 </a>
-<img style="vertical-align: left" src="https://github.com/user-attachments/assets/56794abc-206a-4127-9f97-8850473170cf" width="10px" alt="showcase"/>
+<img style="vertical-align: left" src="https://github.com/user-attachments/assets/56794abc-206a-4127-9f97-8850473170cf" width="10px"/>
 
 <a href="https://github.com/LopyMine/Profile/wiki/Creating-Animation-Config">
 <img style="vertical-align: left" src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/creating_animation_texture/goto/creating_animation_texture_next.png?raw=true" width="345px" alt="Next"/>
