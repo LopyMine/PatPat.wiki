@@ -289,12 +289,12 @@ Well, now we know what options exist.
 
 <p>
 
-<a href="https://github.com/LopyMine/Profile/wiki/Creating-Animation-Texture">
+<a href="https://github.com/LopyMine/PatPat/wiki/Creating-Animation-Texture">
 <img style="vertical-align: left" src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/creating_animation_config/goto/creating_animation_config_previous.png?raw=true" width="345px" alt="Previous"/>
 </a>
 <img style="vertical-align: left" src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/space.png?raw=true" width="10px"/>
 
-<a href="https://github.com/LopyMine/Profile/wiki/Adding-Animation-Sound(s)">
+<a href="https://github.com/LopyMine/PatPat/wiki/Adding-Animation-Sound(s)">
 <img style="vertical-align: left" src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/creating_animation_config/goto/creating_animation_config_next.png?raw=true" width="345px" alt="Next"/>
 </a>
 
