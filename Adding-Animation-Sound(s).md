@@ -117,12 +117,12 @@ Here is what we want to add:
 
 <p>
 
-<a href="https://github.com/LopyMine/Profile/wiki/Creating-Animation-Config">
+<a href="https://github.com/LopyMine/PatPat/wiki/Creating-Animation-Config">
 <img style="vertical-align: left" src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/adding_animation_sound/goto/adding_animation_sound(s)_previous.png?raw=true" width="345px" alt="Previous"/>
 </a>
 <img style="vertical-align: left" src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/space.png?raw=true" width="10px"/>
 
-<a href="https://github.com/LopyMine/Profile/wiki/Ready%E2%80%90To%E2%80%90Use-Resource-Pack">
+<a href="https://github.com/LopyMine/PatPat/wiki/Ready%E2%80%90To%E2%80%90Use-Resource-Pack">
 <img style="vertical-align: left" src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/adding_animation_sound/goto/adding_animation_sound(s)_next.png?raw=true" width="345px" alt="Next"/>
 </a>
 
