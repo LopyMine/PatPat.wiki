@@ -3,7 +3,7 @@ If you want, you can download template resource pack for your custom animations 
 # Resource Pack Structure
 ```
 .
-└── Piston/
+└── Template Custom Animation/
     ├── assets/
     │   └── patpat/
     │       ├── sounds.json
