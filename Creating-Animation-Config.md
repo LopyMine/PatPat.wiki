@@ -241,13 +241,13 @@ to write your uuid here.
 
 ## Example of Custom Animation Config
 
-PatPat Mod has own example of Custom Animation Config with all options, you can look at it [here]().
+PatPat Mod has own example of Custom Animation Config with all options, you can look at it [here](https://github.com/LopyMine/PatPat/blob/master/src/main/resources/example/example_custom_animation_config.json5).
 
 ## Creating Own Custom Animation Config
 
 Well, now we know what options exist.
 
-1) Let's try to create our own simple config file based on this [example](#example-of-custom-animation-config):
+1) Let's try to create our own simple config file based on [this](https://github.com/LopyMine/PatPat/blob/master/src/main/resources/example/example_custom_animation_config.json5) example config:
 
 `animated_piston.json5`
 
