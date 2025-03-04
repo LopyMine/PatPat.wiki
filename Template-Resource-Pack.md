@@ -2,10 +2,12 @@ If you want, you can download template resource pack for your custom animations 
 
 # Resource Pack Structure
 ```
-Resource Pack Name/
-├── assets/
-│   └── my-totem-doll/
-│       └── dolls/
-│           └── your_doll.bbmodel
-└── pack.mcmeta
+.
+└── Template Custom Animation/
+    ├── assets/
+    │   └── patpat/
+    │       ├── sounds.json
+    │       ├── sounds
+    │       └── texture
+    └── pack.mcmeta
 ```
