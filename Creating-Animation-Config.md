@@ -1,7 +1,7 @@
 Now we need to create a config file for our animation. It can be only `.json` and `.json5`. You can put this file in any
 subfolder of the `assets/patpat/` folder.
 
-PatPat Mod has own example of Custom Animation Config with all options, you can look at it [here](https://github.com/LopyMine/PatPat/blob/master/src/main/resources/example/example_custom_animation_config.json5).
+PatPat Mod has own [example config](https://github.com/LopyMine/PatPat/blob/master/src/main/resources/example/example_custom_animation_config.json5) for custom animation with all options.
 
 So, let's find out what each option is for, and what options exist in general:
 
