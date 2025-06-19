@@ -7,7 +7,7 @@ subfolder of the `assets/patpat/` folder.
 
 ### `version` <img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/required.png?raw=true" width="60px" alt="status"/>
 
-> Version: `1.0.0` | Type: `String` | Example: `1.5.2`
+> Since: `1.0.0` | Type: `String` | Example: `1.5.2`
 
 Indicates a version of the config file. This is necessary so that in the future the mod can process old config options.
 Specify a string with three numbers separated by a dot without spaces.
@@ -16,7 +16,7 @@ Specify a string with three numbers separated by a dot without spaces.
 
 ### `priority` <img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/optional.png?raw=true" width="60px" alt="status"/>
 
-> Version: `1.0.0` | Type: `Integer` | Example: `10` | Default Value: `0`
+> Since: `1.0.0` | Type: `Integer` | Example: `10` | Default Value: `0`
 
 Indicates priority of custom animation. Specify a number from `-2147483648` to `2147483647`.
 
@@ -37,8 +37,7 @@ Try to avoid MIN and MAX values, range [-10000, 10000] is more than enough!
 >* If custom animations are in different resource packs, then will be used custom animation from the highest resource pack.
 >* If custom animations are in the same resource pack, then will be used custom animation with the
    higher [priority](#priority-img-srcimgoptionalpng-width60px-altstatus).
-
-* If the priority is the same, then it's sorted based on the file path.
+>* If the priority is the same, then it's sorted based on the file path.
 
 </details>
 
@@ -46,7 +45,7 @@ Try to avoid MIN and MAX values, range [-10000, 10000] is more than enough!
 
 ### `animation` <img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/required.png?raw=true" width="60px" alt="status"/>
 
-> Version: `1.0.0` | See "[About "animation" Object](#about-animation-object)"
+> Since: `1.0.0` | See "[About "animation" Object](#about-animation-object)"
 
 Contains animation settings, like duration, sounds, etc.
 
@@ -54,7 +53,7 @@ Contains animation settings, like duration, sounds, etc.
 
 ### `blacklist` <img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/optional.png?raw=true" width="60px" alt="status"/>
 
-> Version: `1.0.0` | Type: `Boolean` | Example: `false` or `true` | Default Value: `false`
+> Since: `1.0.0` | Type: `Boolean` | Example: `false` or `true` | Default Value: `false`
 
 Switch `entities` list to whitelist[false] mode, or blacklist[true].
 
@@ -66,7 +65,7 @@ Switch `entities` list to whitelist[false] mode, or blacklist[true].
 
 ### `entities` <img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/required.png?raw=true" width="60px" alt="status"/>
 
-> Version: `1.0.0` | See "[About "entity" Object](#about-entity-object)"
+> Since: `1.0.0` | See "[About "entity" Object](#about-entity-object)"
 
 Contains entities on which this animation will play. You can set it to `all` to select all entities.
 
@@ -74,7 +73,7 @@ Contains entities on which this animation will play. You can set it to `all` to 
 
 ### `texture` <img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/required.png?raw=true" width="60px" alt="status"/>
 
-> Version: `1.0.0` | Type: `String` | Example: `patpat:textres/path/to/texture.png`
+> Since: `1.0.0` | Type: `String` | Example: `patpat:textres/path/to/texture.png`
 
 Contains a path to texture that will be used on playing animation.
 
@@ -84,7 +83,7 @@ All animation textures should be in 'textures/' folder, because mod will search 
 
 ### `duration` <img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/required.png?raw=true" width="60px" alt="status"/>
 
-> Version: `1.0.0` | Type: `Integer` | Example: `300`
+> Since: `1.0.0` | Type: `Integer` | Example: `300`
 
 Indicates animation duration in ms. Cannot be negative.
 
@@ -92,7 +91,7 @@ Indicates animation duration in ms. Cannot be negative.
 
 ### `frame` <img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/required.png?raw=true" width="60px" alt="status"/>
 
-> Version: `1.0.0` | See "[About "frame" Object](#about-frame-object)"
+> Since: `1.0.0` | See "[About "frame" Object](#about-frame-object)"
 
 Contains frame settings, like total frames count, offsets, scaling, etc.
 
@@ -100,7 +99,7 @@ Contains frame settings, like total frames count, offsets, scaling, etc.
 
 ### `sound` <img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/required.png?raw=true" width="60px" alt="status"/>
 
-> Version: `1.0.0` | See "[About "sound" Object](#about-sound-object)"
+> Since: `1.0.0` | See "[About "sound" Object](#about-sound-object)"
 
 Indicates a sound that will be played with animation, and optionally sound min/max pitch and volume.
 
@@ -108,7 +107,7 @@ Indicates a sound that will be played with animation, and optionally sound min/m
 
 ### `totalFrames` <img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/required.png?raw=true" width="60px" alt="status"/>
 
-> Version: `1.0.0` | Type: `Integer` | Example: `5`
+> Since: `1.0.0` | Type: `Integer` | Example: `5`
 
 Indicates total frames at your [texture](#custom-animation-texture).
 
@@ -116,7 +115,7 @@ Indicates total frames at your [texture](#custom-animation-texture).
 
 ### `scaleX` <img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/optional.png?raw=true" width="60px" alt="status"/>
 
-> Version: `1.0.0` | Type: `Double` | Example: `1.5` | Default Value: `0.9`
+> Since: `1.0.0` | Type: `Double` | Example: `1.5` | Default Value: `0.9`
 
 Indicates texture scaling by X axis. For example, if the value is `2.0`, then the texture will be two times larger.
 
@@ -124,7 +123,7 @@ Indicates texture scaling by X axis. For example, if the value is `2.0`, then th
 
 ### `scaleY` <img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/optional.png?raw=true" width="60px" alt="status"/>
 
-> Version: `1.0.0` | Type: `Double` | Example: `1.5` | Default Value: `0.9`
+> Since: `1.0.0` | Type: `Double` | Example: `1.5` | Default Value: `0.9`
 
 Indicates texture scaling by Y axis. For example, if the value is `2.0`, then the texture will be two times larger.
 
@@ -132,7 +131,7 @@ Indicates texture scaling by Y axis. For example, if the value is `2.0`, then th
 
 ### `offsetX` <img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/optional.png?raw=true" width="60px" alt="status"/>
 
-> Version: `1.0.0` | Type: `Double` | Example: `-1.5` | Default Value: `0.0`
+> Since: `1.0.0` | Type: `Double` | Example: `-1.5` | Default Value: `0.0`
 
 Indicates texture offset by X axis.
 
@@ -140,7 +139,7 @@ Indicates texture offset by X axis.
 
 ### `offsetY` <img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/optional.png?raw=true" width="60px" alt="status"/>
 
-> Version: `1.0.0` | Type: `Double` | Example: `1.5` | Default Value: `0.0`
+> Since: `1.0.0` | Type: `Double` | Example: `1.5` | Default Value: `0.0`
 
 Indicates texture offset by Y axis.
 
@@ -148,7 +147,7 @@ Indicates texture offset by Y axis.
 
 ### `offsetZ` <img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/optional.png?raw=true" width="60px" alt="status"/>
 
-> Version: `1.0.0` | Type: `Double` | Example: `-1.5` | Default Value: `0.0`
+> Since: `1.0.0` | Type: `Double` | Example: `-1.5` | Default Value: `0.0`
 
 Indicates texture offset by Z axis.
 
@@ -156,7 +155,7 @@ Indicates texture offset by Z axis.
 
 ### `id` <img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/required.png?raw=true" width="60px" alt="status"/>
 
-> Version: `1.0.0` | Type: `String` | Example: `patpat:pat_sound`
+> Since: `1.0.0` | Type: `String` | Example: `patpat:pat_sound`
 
 Indicates sound id.
 
@@ -164,7 +163,7 @@ Indicates sound id.
 
 ### `minPitch` <img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/optional.png?raw=true" width="60px" alt="status"/>
 
-> Version: `1.0.0` | Type: `Double` | Example: `1.5` | Default Value: `1.0`
+> Since: `1.0.0` | Type: `Double` | Example: `1.5` | Default Value: `1.0`
 
 Indicates min value of sound pitch.
 
@@ -172,7 +171,7 @@ Indicates min value of sound pitch.
 
 ### `maxPitch` <img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/optional.png?raw=true" width="60px" alt="status"/>
 
-> Version: `1.0.0` | Type: `Double` | Example: `1.5` | Default Value: `1.0`
+> Since: `1.0.0` | Type: `Double` | Example: `1.5` | Default Value: `1.0`
 
 Indicates max value of sound pitch.
 
@@ -180,7 +179,7 @@ Indicates max value of sound pitch.
 
 ### `volume` <img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/optional.png?raw=true" width="60px" alt="status"/>
 
-> Version: `1.0.0` | Type: `Double` | Example: `1.5` | Default Value: `1.0`
+> Since: `1.0.0` | Type: `Double` | Example: `1.5` | Default Value: `1.0`
 
 Indicates volume of sound.
 
@@ -188,7 +187,7 @@ Indicates volume of sound.
 
 ### `id` <img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/optional.png?raw=true" width="60px" alt="status"/>
 
-> Version: `1.0.0` | Type: `String` | Example: `minecraft:pig`
+> Since: `1.0.0` | Type: `String` | Example: `minecraft:pig`
 
 Indicates an entity type. If not present, PatPat mod will pass comparing this option.
 
@@ -196,7 +195,7 @@ Indicates an entity type. If not present, PatPat mod will pass comparing this op
 
 ### `name` <img src="https://github.com/LopyMine/PatPat/blob/master/img/wiki/optional.png?raw=true" width="60px" alt="status"/>
 
-> Version: `1.0.0` | Type: `String` | Example: `My Cute Dog`
+> Since: `1.0.0` | Type: `String` | Example: `My Cute Dog`
 
 Indicates an entity name. Entity name means entity name, not entity type name. For example, I named my dog
 to `My Cute Dog` and I want to use my animation only for entities, which has this name, then I should write
@@ -216,10 +215,7 @@ UUID: `192e3748-12d5-4573-a8a5-479cd394a1dc`.
 
 > Version: `1.0.0` | See "[About "from" Object](#about-from-object)"
 
-Indicates entity UUID.
-Usually you will use it to specify your animation on a specific player, which has its own unique UUID.
-For example, I want to use my animation only at player `LopyMine`, I will write here his
-UUID: `192e3748-12d5-4573-a8a5-479cd394a1dc`.
+Specifies who will trigger this animation. For example, if there are two players, and the animation should only work if one of them pats the dog, then this can be configured in this option.`.
 
 ## — About 'from' Object —
 
