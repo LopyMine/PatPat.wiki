@@ -1,7 +1,9 @@
 Now we need to create a config file for our animation. It can be only `.json` and `.json5`. You can put this file in any
 subfolder of the `assets/patpat/` folder.
 
-1) First, let's find out what options exist:
+PatPat Mod has own example of Custom Animation Config with all options, you can look at it [here](https://github.com/LopyMine/PatPat/blob/master/src/main/resources/example/example_custom_animation_config.json5).
+
+So, let's find out what each option is for, and what options exist in general:
 
 ## — Main Options —
 
@@ -235,15 +237,9 @@ pat someone, then you will need to write your nickname here.
 Indicates player UUID. For example, you want an animation that will only work if **you** pat someone, then you will need
 to write your uuid here.
 
-## Example of Custom Animation Config
-
-PatPat Mod has own example of Custom Animation Config with all options, you can look at it [here](https://github.com/LopyMine/PatPat/blob/master/src/main/resources/example/example_custom_animation_config.json5).
-
 ## Creating Own Custom Animation Config
 
-Well, now we know what options exist.
-
-1) Let's try to create our own simple config file based on [this](https://github.com/LopyMine/PatPat/blob/master/src/main/resources/example/example_custom_animation_config.json5) example config:
+1) Let's try to create our own simple config file based on [this example config](https://github.com/LopyMine/PatPat/blob/master/src/main/resources/example/example_custom_animation_config.json5):
 
 `animated_piston.json5`
 
