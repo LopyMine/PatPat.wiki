@@ -59,8 +59,8 @@ Here is what we want to add:
 		// ...
 		"sound": {
 			"id": "patpat:patpat_piston_sound_id",
-			"min_pitch": 0.5,
-			"max_pitch": 1.5,
+			"minPitch": 0.5,
+			"maxPitch": 1.5,
 			"volume": 0.8
 		},
 		// ...
